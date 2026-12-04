@@ -21,7 +21,7 @@ Our products integrate with modern robotics and AI frameworks, supporting roboti
 
 Explore open-source software, robot models, simulation tools, and technical documentation for Tesollo robotic hands and grippers.
 
-| Resource<br><img width="320" height="1"> | Description |
+| Resource<br><img width="450" height="1"> | Description |
 |---|---|
 | [ROS 2 Drivers & Packages](https://github.com/tesollodelto/tesollo_ros2) | ROS 2 drivers, ros2_control interfaces, MoveIt 2, Gazebo simulation, and SDK integration resources. |
 | [Robot Models – URDF, USD, XML](https://github.com/tesollodelto/tesollo_model) | Robot models for simulation, visualization, motion planning, and system integration. |
