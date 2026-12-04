@@ -21,14 +21,14 @@ Our products integrate with modern robotics and AI frameworks, supporting roboti
 
 Explore open-source software, robot models, simulation tools, and technical documentation for Tesollo robotic hands and grippers.
 
-| Resource <img width="450"> | Description |
+| Resource | Description |
 |---|---|
-| [ROS 2 Drivers & Packages](https://github.com/tesollodelto/tesollo_ros2) | ROS 2 drivers, ros2_control interfaces, MoveIt 2, Gazebo simulation, and SDK integration resources. |
-| [Robot Models – URDF, USD, XML](https://github.com/tesollodelto/tesollo_model) | Robot models for simulation, visualization, motion planning, and system integration. |
-| [Isaac Sim Fingertips – Sensor Modules](https://github.com/tesollodelto/tesollo_sensor_lab) | Sensor modules for Tesollo fingertips: tactile (TAC1, TAC2, TAC3), 3-axis force (F1), and 6-axis force/torque (FT1), with live value windows. |
-| [Isaac Sim Toolkit – Hand Composer](https://github.com/tesollodelto/tesollo_sim) | Isaac Sim extension for building custom hand models with sensor fingertips through a UI. |
-| [Isaac Sim Tutorial – Reinforcement Learning](https://github.com/tesollodelto/tesollo_rl) | Reinforcement learning environments, task configurations, and training examples based on NVIDIA Isaac Sim and Isaac Lab. |
-| [Release Notes – DGManager, DGSDK, Firmware](https://tesollodelto.github.io/tesollo-release-notes/) | Version histories, software updates, new features, improvements, and bug fixes. |
+| [ROS&nbsp;2&nbsp;Drivers&nbsp;&&nbsp;Packages](https://github.com/tesollodelto/tesollo_ros2) | ROS 2 drivers, ros2_control interfaces, MoveIt 2, Gazebo simulation, and SDK integration resources. |
+| [Robot&nbsp;Models&nbsp;–&nbsp;URDF,&nbsp;USD,&nbsp;XML](https://github.com/tesollodelto/tesollo_model) | Robot models for simulation, visualization, motion planning, and system integration. |
+| [Isaac&nbsp;Sim&nbsp;Fingertips&nbsp;–&nbsp;Sensor&nbsp;Modules](https://github.com/tesollodelto/tesollo_sensor_lab) | Sensor modules for Tesollo fingertips: tactile (TAC1, TAC2, TAC3), 3-axis force (F1), and 6-axis force/torque (FT1), with live value windows. |
+| [Isaac&nbsp;Sim&nbsp;Toolkit&nbsp;–&nbsp;Hand&nbsp;Composer](https://github.com/tesollodelto/tesollo_sim) | Isaac Sim extension for building custom hand models with sensor fingertips through a UI. |
+| [Isaac&nbsp;Sim&nbsp;Tutorial&nbsp;–&nbsp;Reinforcement&nbsp;Learning](https://github.com/tesollodelto/tesollo_rl) | Reinforcement learning environments, task configurations, and training examples based on NVIDIA Isaac Sim and Isaac Lab. |
+| [Release&nbsp;Notes&nbsp;–&nbsp;DGManager,&nbsp;DGSDK,&nbsp;Firmware](https://tesollodelto.github.io/tesollo-release-notes/) | Version histories, software updates, new features, improvements, and bug fixes. |
 
 ## Documentation & Support
 
